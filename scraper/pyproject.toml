@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scraper"
+version = "0.1.0"
+description = "Async data scraper CLI"
+readme = "README.md"
+authors = [{ name = "Your Name" }]
+requires-python = ">=3.9"
+dependencies = [
+  "httpx>=0.27.0",
+  "beautifulsoup4>=4.12.3",
+]
+
+[project.scripts]
+scraper = "scraper.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
